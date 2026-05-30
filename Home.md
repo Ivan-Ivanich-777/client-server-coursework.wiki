@@ -2,9 +2,12 @@
 
 ## Авторы проекта
 
-| Имя | Роль | GitHub |
-|-----|------|--------|
-| Гусев Иван | Разработчик | [@Ivan-Ivanich-777](https://github.com/Ivan-Ivanich-777) |
+| Имя | Роль |
+|-----|------|
+| Гусев Иван | Разработчик |
+| Сиухин Александр | Разработчик |
+| Дмитрий Мережкин | Разработчик |
+| Строгалов Никита | Разработчик |
 
 ## О проекте
 Клиент-серверное приложение для построения графиков кусочно-заданной функции.
@@ -44,5 +47,3 @@ reg&login&pass&email -> code_sent -> verify&email&code -> reg+
 forgot&login -> code_sent -> reset&login&code&newpass -> reset+
 check&task&x&y -> check+/check-
 calc_table&a&b&c -> table_data&...
-![alt](url)
-![alt](url)
