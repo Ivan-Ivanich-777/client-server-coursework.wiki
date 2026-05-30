@@ -1,3 +1,19 @@
+﻿# MathSolver Project
+
+## Авторы проекта
+
+| Имя | Роль | GitHub |
+|-----|------|--------|
+| Гусев Иван | Разработчик | [@Ivan-Ivanich-777](https://github.com/Ivan-Ivanich-777) |
+
+## О проекте
+Клиент-серверное приложение для построения графиков кусочно-заданной функции.
+
+## Технологии
+C++, Qt6, TCP, SQLite, Docker, Doxygen
+
+## Год
+2026
 # Архитектура (MVC)
 ## Сервер
 myserver.cpp - TCP интерфейс | servercore.cpp - логика | dbmanager.cpp - БД (Singleton)
